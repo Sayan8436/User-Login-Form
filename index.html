@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Login Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<div class="login-box">
+
+    <div class="theme-toggle">
+        <button id="themeBtn">🌙 Theme</button>
+    </div>
+
+    <h2>Login Form</h2>
+
+    <form id="loginForm">
+
+        <div class="input-group">
+            <input type="text" id="email" required>
+            <label>Email Address</label>
+        </div>
+
+        <div class="input-group">
+            <input type="password" id="password" required>
+            <label>Password</label>
+            <span id="togglePassword" class="toggle-password">
+                👁
+            </span>
+        </div>
+
+        <div class="strength">
+            <div id="strengthBar"></div>
+        </div>
+
+        <div class="options">
+            <label>
+                <input type="checkbox">
+                Remember Me
+            </label>
+        </div>
+
+        <button type="submit" id="loginBtn">
+            Login
+        </button>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
